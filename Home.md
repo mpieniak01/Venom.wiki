@@ -1,4 +1,4 @@
-# Welcome to Venom Wiki 🐍
+[text](url)# Welcome to Venom Wiki 🐍
 
 **Venom Meta-Intelligence** is an autonomous AI agent system designed for **Local-First** execution. This documentation covers installation, configuration, and architecture.
 
@@ -28,9 +28,9 @@ We strongly recommend using **WSL2** for native Linux performance on Windows.
 3. [Running Venom](Running)
 
 ### 🧠 Core Concepts
-* [System Architecture](Architecture)
-* [Agents Overview](Agents)
-* [Memory (LanceDB)](Memory)
+* [System Architecture](https://github.com/mpieniak01/Venom/blob/main/docs/VENOM_MASTER_VISION_V1.md)
+* [Agents Overview](https://github.com/mpieniak01/Venom/blob/main/docs/AGENTS_INDEX.md)
+* [Memory (LanceDB)](Mhttps://github.com/mpieniak01/Venom/blob/main/docs/MEMORY_IN_CHAT.md)
 
 ### ℹ️ Project Info
 * [License (MIT)](https://github.com/mpieniak01/Venom/blob/main/LICENSE)
