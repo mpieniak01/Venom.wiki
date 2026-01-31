@@ -10,7 +10,7 @@ Open PowerShell as **Administrator** and run:
 wsl --install
 Restart your computer. After reboot, complete the Ubuntu setup (username/password) in the terminal window.
 
-2. Prepare Ubuntu Environment
+## 2. Prepare Ubuntu Environment
 Open your Ubuntu terminal and install core dependencies:
 
 Bash
@@ -19,12 +19,12 @@ sudo apt update && sudo apt upgrade -y
 
 # Install Python, Git, and build tools
 sudo apt install -y python3 python3-pip python3-venv git make build-essential curl
-3. Clone Repository
+## 3. Clone Repository
 Bash
 cd ~
 git clone [https://github.com/mpieniak01/Venom.git](https://github.com/mpieniak01/Venom.git)
 cd Venom
-4. Backend Setup (Python)
+## 4. Backend Setup (Python)
 Create a virtual environment to keep your system clean:
 
 Bash
@@ -39,7 +39,7 @@ pip install --upgrade pip
 pip install -r requirements.txt
 Note: Always run source .venv/bin/activate when opening a new terminal.
 
-5. Frontend Setup (Node.js)
+## 5. Frontend Setup (Node.js)
 The Cockpit UI (Next.js) requires Node.js. Install it via nvm:
 
 Bash
