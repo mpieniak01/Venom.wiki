@@ -1,5 +1,3 @@
-The step-by-step guide for WSL2.
-
 # Installation & Requirements 🛠️
 
 > ⚠️ **Recommendation:** Venom is optimized for **WSL2 (Windows Subsystem for Linux)**. Running directly on Windows (PowerShell/CMD) is not officially supported due to AI library dependencies (uvloop, lancedb).
