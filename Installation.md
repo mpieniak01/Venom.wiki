@@ -55,4 +55,5 @@ nvm install --lts
 # Install frontend dependencies
 npm --prefix web-next install
 ✅ Done!
+
 Your environment is ready. Go to [Configuration](https://www.google.com/search?q=Configuration) to set up your keys.
